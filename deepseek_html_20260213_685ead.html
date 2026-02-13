@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>YOUTUBE VIEW · SUDHANSHU HACKZ · MOBILE</title>
+  <!-- modern mobile fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ---------- PURE MOBILE UI · OPTIMIZED FOR PHONES ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #03070a;
+      background: radial-gradient(circle at 50% 20%, #0f1c26, #030609);
+      font-family: 'Inter', sans-serif;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #f0faff;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* phone frame — edge to edge with safe padding */
+    .phone-frame {
+      width: 100%;
+      max-width: 480px; /* typical phone width */
+      margin: 0 auto;
+      background: rgba(8, 18, 26, 0.85);
+      backdrop-filter: blur(30px);
+      -webkit-backdrop-filter: blur(30px);
+      border-radius: 40px 40px 30px 30px;
+      box-shadow: 0 25px 50px -8px black, 0 0 0 1px rgba(0, 255, 255, 0.15);
+      padding: 22px 20px 30px;
+      border: 1px solid rgba(0,230,250,0.2);
+    }
+
+    /* everything inside phone */
+    .mobile-container {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* ----- compact, bold header for mobile ----- */
+    .mobile-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .mobile-brand h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(145deg, #ffffff, #b3f0ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mobile-brand h1 i {
+      font-size: 1.9rem;
+      color: #ff5e5e;
+      text-shadow: 0 0 12px red;
+    }
+
+    .hackz-mob {
+      background: #001c29;
+      padding: 8px 16px;
+      border-radius: 40px;
+      border: 1px solid #0cf;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #cbf0ff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 0 15px #00a6ff4d;
+    }
+
+    .badge-mix {
+      background: #003f55;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid cyan;
+      align-self: flex-start;
+    }
+
+    /* ----- input card — big fingers friendly ----- */
+    .yt-mobile-card {
+      background: #0a1a26c0;
+      backdrop-filter: blur(10px);
+      border: 1px solid #1f6f8f;
+      border-radius: 32px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .label-mob {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .label-mob i {
+      font-size: 1.8rem;
+      color: #4ec9e1;
+    }
+
+    .label-mob span {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #e2f3ff;
+    }
+
+    .yt-input-mob {
+      width: 100%;
+      padding: 16px 22px;
+      background: #0e1e2c;
+      border: 2px solid #1e6a8a;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      color: white;
+      outline: none;
+      box-shadow: inset 0 6px 12px black;
+    }
+
+    .yt-input-mob:focus {
+      border-color: #1ee8ff;
+      background: #0f1f2e;
+    }
+
+    .load-btn-mob {
+      background: linear-gradient(145deg, #0081b4, #00a6d3);
+      border: none;
+      padding: 16px 28px;
+      border-radius: 100px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid #9befff;
+      box-shadow: 0 10px 25px #0066aa, 0 0 30px #00b3ff;
+      cursor: pointer;
+    }
+
+    .load-btn-mob i {
+      font-size: 1.5rem;
+    }
+
+    .load-btn-mob:active {
+      scale: 0.97;
+      background: linear-gradient(145deg, #006d99, #008fc0);
+    }
+
+    /* ----- MIX TAGS SLIDER — BIG TOUCH TARGET ----- */
+    .mix-panel-mob {
+      background: #05222ec0;
+      backdrop-filter: blur(8px);
+      border: 1px solid #2882a0;
+      border-radius: 36px;
+      padding: 22px 20px;
+    }
+
+    .mix-header-mob {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .mix-header-mob i {
+      font-size: 1.9rem;
+      color: #6ddaff;
+    }
+
+    .mix-header-mob span {
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: linear-gradient(145deg, #d4f4ff, #99e2ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .slider-area {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .tag-row-mob {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .tag-count-big-mob {
+      background: #003d57;
+      padding: 10px 24px;
+      border-radius: 60px;
+      border: 2px solid #29ffd9;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: white;
+      text-shadow: 0 0 25px cyan;
+      line-height: 1;
+    }
+
+    /* touch-friendly slider */
+    input[type=range] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 14px;
+      background: linear-gradient(90deg, #005f7a, #00d4ff);
+      border-radius: 100px;
+      outline: none;
+      border: none;
+      box-shadow: inset 0 2px 10px black;
+    }
+
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 44px;
+      height: 44px;
+      background: white;
+      border-radius: 50%;
+      border: 3px solid #001f2a;
+      box-shadow: 0 0 35px cyan, 0 0 70px #00b3ff, 0 4px 10px black;
+      cursor: pointer;
+      transition: 0.08s;
+    }
+
+    input[type=range]::-webkit-slider-thumb:hover {
+      background: #f0fcff;
+      scale: 1.1;
+    }
+
+    .slider-labels {
+      display: flex;
+      justify-content: space-between;
+      color: #a7dbe9;
+      font-weight: 600;
+      padding: 0 6px;
+    }
+
+    .apply-btn-mob {
+      background: rgba(0, 160, 210, 0.2);
+      border: 2px solid #0ef;
+      padding: 16px 28px;
+      border-radius: 80px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #ecfdff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .apply-btn-mob i {
+      font-size: 1.7rem;
+      color: #a4f0ff;
+    }
+
+    .apply-btn-mob:active {
+      background: #0077a0;
+      border-color: #bdf6ff;
+    }
+
+    /* ----- VIDEO GRID — MOBILE FRIENDLY COLUMN ----- */
+    .video-section-mob {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .gallery-head-mob {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .gallery-head-mob h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #dcf5ff;
+    }
+
+    .grid-counter-mob {
+      background: #002f44;
+      padding: 8px 18px;
+      border-radius: 50px;
+      border: 1px solid cyan;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    /* single column grid for mobile */
+    .video-grid-mob {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .video-card-mob {
+      background: #0a1f2bd9;
+      backdrop-filter: blur(8px);
+      border: 1px solid #2c8da0;
+      border-radius: 28px;
+      padding: 18px 16px 22px;
+      transition: 0.2s;
+      box-shadow: 0 18px 25px -15px black;
+    }
+
+    .video-wrapper-mob {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      border: 2px solid #1a6f85;
+      background: black;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .meta-mob {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 16px;
+      font-size: 1rem;
+      color: #c9ecff;
+    }
+
+    .tag-pill-mob {
+      background: #004466;
+      padding: 6px 20px;
+      border-radius: 50px;
+      border: 1px solid #3ee0ff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .empty-state-mob {
+      background: #0c1f2bb0;
+      border-radius: 40px;
+      padding: 50px 20px;
+      text-align: center;
+      border: 1.5px dashed #27c5ff;
+      font-size: 1.3rem;
+      color: #d0f0ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      backdrop-filter: blur(8px);
+    }
+
+    .footer-mob {
+      display: flex;
+      justify-content: space-between;
+      color: #549bb0;
+      font-size: 0.85rem;
+      margin-top: 15px;
+      border-top: 1px solid #1e5d70;
+      padding-top: 18px;
+    }
+
+    /* touch optimizations */
+    button, .apply-btn-mob, .load-btn-mob, .tag-item {
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    /* remove old grid */
+    .video-grid {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- phone-sized container · pure mobile UI -->
+  <div class="phone-frame">
+    <div class="mobile-container">
+
+      <!-- ========== HEADER – COMPACT ========== -->
+      <div class="mobile-brand">
+        <div class="brand-row">
+          <h1>
+            <i class="fab fa-youtube"></i> YT VIEW
+          </h1>
+          <span class="hackz-mob">
+            <i class="fas fa-shield"></i> S·HACKZ
+          </span>
+        </div>
+        <span class="badge-mix">
+          <i class="fas fa-sliders-h"></i> MIX TAGS 1–50
+        </span>
+      </div>
+
+      <!-- ========== YOUTUBE LINK INPUT (THUMB FRIENDLY) ========== -->
+      <div class="yt-mobile-card">
+        <div class="label-mob">
+          <i class="fab fa-youtube"></i>
+          <span>Link</span>
+        </div>
+        <input type="text" id="ytLinkMobile" class="yt-input-mob" placeholder="Paste YouTube link" value="https://www.youtube.com/watch?v=2Kfp50uTQv0">
+        <button id="loadBtnMobile" class="load-btn-mob">
+          <i class="fas fa-play"></i> LOAD VIDEO
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <!-- ========== MIX TAGS SLIDER · 1–50 · NO STATIC TAGS TEXT ========== -->
+      <div class="mix-panel-mob">
+        <div class="mix-header-mob">
+          <i class="fas fa-sliders-h"></i>
+          <span>MIX TAGS</span>
+        </div>
+        <div class="slider-area">
+          <div class="tag-row-mob">
+            <span style="font-size:1.2rem; font-weight:500;"><i class="fas fa-tag"></i> COUNT</span>
+            <span id="tagCountDisplayMobile" class="tag-count-big-mob">10</span>
+          </div>
+          <!-- big slider thumb for fat fingers -->
+          <input type="range" id="tagSliderMobile" min="1" max="50" value="10" step="1">
+          <div class="slider-labels">
+            <span>1</span>
+            <span>25</span>
+            <span>50</span>
+          </div>
+          <div id="applyMixMobile" class="apply-btn-mob">
+            <i class="fas fa-rotate-right"></i> APPLY MIX
+            <span style="background: #004466; padding: 5px 18px; border-radius: 40px;" id="previewTagMobile">10</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== VIDEO GRID — MOBILE STACK ========== -->
+      <div class="video-section-mob">
+        <div class="gallery-head-mob">
+          <h2>
+            <i class="fas fa-grid-2"></i> MIX PREVIEW
+          </h2>
+          <div id="gridCounterMobile" class="grid-counter-mob">
+            <i class="fas fa-tag"></i> 10 TAGS
+          </div>
+        </div>
+
+        <!-- dynamic grid container (mobile version) -->
+        <div id="videoGridMobile" class="video-grid-mob">
+          <!-- injected via JS -->
+        </div>
+        <!-- empty state -->
+        <div id="emptyStateMobile" class="empty-state-mob" style="display: none;">
+          <i class="fas fa-film" style="font-size: 2.5rem;"></i>
+          <span>Paste link & apply mix</span>
+        </div>
+      </div>
+
+      <!-- ========== FOOTER ========== -->
+      <div class="footer-mob">
+        <span><i class="fas fa-bolt"></i> YOUTUBE VIEW</span>
+        <span><i class="fas fa-crown"></i> SUDHANSHU HACKZ</span>
+      </div>
+
+    </div> <!-- end mobile-container -->
+  </div> <!-- end phone-frame -->
+
+  <script>
+    (function() {
+      "use strict";
+
+      // ---------- MOBILE OPTIMIZED · MIX TAGS 1-50 · PHONE UI ----------
+      const ytInput = document.getElementById('ytLinkMobile');
+      const loadBtn = document.getElementById('loadBtnMobile');
+      const videoGrid = document.getElementById('videoGridMobile');
+      const emptyState = document.getElementById('emptyStateMobile');
+      const gridCounter = document.getElementById('gridCounterMobile');
+
+      // slider elements
+      const tagSlider = document.getElementById('tagSliderMobile');
+      const tagCountDisplay = document.getElementById('tagCountDisplayMobile');
+      const previewTag = document.getElementById('previewTagMobile');
+      const applyMixBtn = document.getElementById('applyMixMobile');
+
+      // state
+      let currentVideoId = '2Kfp50uTQv0';  // default
+      let currentTagCount = 10;
+
+      // ---------- EXTRACT YOUTUBE ID (supports all formats) ----------
+      function extractVideoId(url) {
+        if (!url || typeof url !== 'string') return null;
+        let trimmed = url.trim();
+        if (trimmed === '') return null;
+        
+        if (/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+        
+        const patterns = [
+          /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/v\/|youtube\.com\/shorts\/)([^&?#%]+)/,
+          /youtube\.com\/watch\?.*?v=([^&]+)/,
+          /y\.be\/([^?&]+)/
+        ];
+        for (let regex of patterns) {
+          let match = trimmed.match(regex);
+          if (match && match[1] && match[1].length >= 10 && match[1].length <= 12) {
+            return match[1];
+          }
+        }
+        
+        try {
+          let urlObj = new URL(trimmed);
+          if (urlObj.hostname.includes('youtube.com') || urlObj.hostname.includes('youtu.be')) {
+            if (urlObj.searchParams.has('v')) {
+              let v = urlObj.searchParams.get('v');
+              if (v && v.length === 11) return v;
+            } else if (urlObj.hostname === 'youtu.be') {
+              let v = urlObj.pathname.split('/')[1];
+              if (v && v.length === 11) return v;
+            } else if (urlObj.pathname.includes('/embed/')) {
+              let v = urlObj.pathname.split('/')[2];
+              if (v && v?.length === 11) return v;
+            } else if (urlObj.pathname.includes('/shorts/')) {
+              let v = urlObj.pathname.split('/')[2];
+              if (v && v.length === 11) return v;
+            }
+          }
+        } catch (e) {}
+        return null;
+      }
+
+      // ---------- RENDER MOBILE GRID (1 to 50 TAGS) ----------
+      function renderMobileGrid(videoId, tagCount) {
+        if (!videoId) {
+          videoGrid.style.display = 'none';
+          emptyState.style.display = 'flex';
+          return;
+        }
+
+        videoGrid.style.display = 'flex';  // column flex
+        emptyState.style.display = 'none';
+        videoGrid.innerHTML = '';
+
+        for (let i = 0; i < tagCount; i++) {
+          const card = document.createElement('div');
+          card.className = 'video-card-mob';
+          
+          const embedUrl = `https://www.youtube.com/embed/${videoId}?modestbranding=1&rel=0&color=white&iv_load_policy=3&playsinline=1`;
+          
+          card.innerHTML = `
+            <div class="video-wrapper-mob">
+              <iframe src="${embedUrl}" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="meta-mob">
+              <span><i class="fas fa-tag"></i> MIX #${i+1}</span>
+              <span class="tag-pill-mob"><i class="fas fa-shield"></i> HACKZ</span>
+            </div>
+          `;
+          videoGrid.appendChild(card);
+        }
+
+        // update counter
+        gridCounter.innerHTML = `<i class="fas fa-tag"></i> ${tagCount} TAGS · MIX`;
+      }
+
+      // ---------- UPDATE SLIDER UI (LIVE) ----------
+      function updateSliderUI() {
+        const val = parseInt(tagSlider.value, 10);
+        tagCountDisplay.textContent = val;
+        previewTag.textContent = val;
+      }
+
+      // ---------- APPLY MIX (RENDER WITH SELECTED COUNT) ----------
+      function applyMixTag() {
+        const newCount = parseInt(tagSlider.value, 10);
+        currentTagCount = newCount;
+        if (currentVideoId) {
+          renderMobileGrid(currentVideoId, currentTagCount);
+        } else {
+          // fallback
+          renderMobileGrid('2Kfp50uTQv0', currentTagCount);
+        }
+      }
+
+      // ---------- HANDLE LOAD VIDEO ----------
+      function handleLoadMobile() {
+        let link = ytInput.value.trim();
+        let videoId = extractVideoId(link);
+        if (videoId) {
+          currentVideoId = videoId;
+          renderMobileGrid(currentVideoId, currentTagCount);
+        } else {
+          videoGrid.style.display = 'none';
+          emptyState.style.display = 'flex';
+          emptyState.innerHTML = `
+            <i class="fas fa-exclamation-triangle" style="font-size:2.5rem;"></i>
+            <span>Invalid link, partner!</span>
+          `;
+        }
+      }
+
+      // ---------- INITIALIZE ----------
+      window.addEventListener('DOMContentLoaded', function() {
+        // set default slider to 10
+        tagSlider.value = 10;
+        currentTagCount = 10;
+        updateSliderUI();
+
+        // default video id
+        const defaultLink = ytInput.value.trim();
+        const id = extractVideoId(defaultLink);
+        if (id) {
+          currentVideoId = id;
+          renderMobileGrid(currentVideoId, currentTagCount);
+        } else {
+          renderMobileGrid('2Kfp50uTQv0', 10);
+        }
+
+        // event listeners
+        loadBtn.addEventListener('click', handleLoadMobile);
+        ytInput.addEventListener('keypress', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            handleLoadMobile();
+          }
+        });
+
+        // slider input event (live number update)
+        tagSlider.addEventListener('input', function() {
+          updateSliderUI();
+        });
+
+        // apply mix button -> manual render
+        applyMixBtn.addEventListener('click', function() {
+          applyMixTag();
+        });
+
+        // for better mobile feel, also apply on touch end? we keep manual.
+        // also allow slider to apply on release? but user expects explicit.
+      });
+
+    })();
+  </script>
+</body>
+</html>
